@@ -1,0 +1,104 @@
+main{
+    overflow : hidden;
+}
+#header{
+    background : white;
+    position : fixed;
+    top : 1;
+	z-index : 10;
+    width : 100%;
+}
+.top{
+    float : left;
+    font : bold 12px arial;
+    margin : 0 15px 0 15px;
+    padding : 10px 0 0 0;
+    border-top : 5px solid transparent;
+}
+.top:hover{
+    border-top : 5px solid #EB4F4F;
+}
+#first{
+    margin :  0 15px 0 80px; 
+    border-top : 5px solid #EB4F4F;
+}
+#fourth{
+    margin : 0 0 0 800px;
+}
+.nav-item:hover{
+    border-top : 2px solid maroon;
+}
+.dropdown-item:hover{
+    color : red;
+}
+#second .col{
+    font : 15px arial;
+    padding : 0 80px;
+}
+#carousel img{
+    width : 100%;
+    height : 500px;
+}
+#buy{
+    text-align : center;
+    padding : 50px 0 30px 0;
+    font : bold 20px arial;
+}
+#cont{
+    padding : 20px 50px 0 50px;
+    margin : 10px;
+}
+.buy{
+    float : left;
+    height : 100px;
+    width : 138px;
+}
+.smb{
+    height : 50px;
+    width : 50px;
+    border-radius : 50%;
+    overflow : hidden;
+    margin : auto;
+    border :1px solid transparent;
+}
+.smb:hover{
+    border : 1px solid black;
+}
+.txt{
+    margin : 5px;
+    font : 12px arial;
+}
+#container{
+    height : 80px;
+    width : 500px;
+    margin : auto;
+    border : 1px solid black;
+    border-radius : 15px;
+}
+.pic{
+    width : 50px;
+    height: 50px;
+    float : left;
+    margin : 15px 10px 15px 15px;
+}
+.text{
+    float : left;
+    margin : 15px 0;
+}
+.upgrade{
+    border : 1px solid black;
+    border-radius : 10px;
+    font : bold 12px arial;
+    height : 25px;
+    width : 120px;
+    float :  left;
+    margin : 25px 0 25px 80px;
+    text-align: center;
+    padding : 5px 0;
+}
+.upgrade:hover{
+    cursor: pointer;
+}
+#connect{
+    margin : 0 0 50px 0;
+}
